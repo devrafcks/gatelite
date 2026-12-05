@@ -209,6 +209,19 @@
   line-height: 1.5;
   color: rgb(244 243 241 / 0.65);
 }
+.ro-lab {
+  color: rgb(244 243 241 / 0.85);
+}
+.ro-lab a {
+  color: rgb(244 243 241);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.ro-lab a:hover,
+.ro-lab a:focus-visible {
+  text-decoration-thickness: 2px;
+}
 .ro-palco {
   position: relative;
   z-index: 1;

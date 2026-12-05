@@ -1,10 +1,11 @@
 "use client"
 
-import { IconArrowUp } from "@tabler/icons-react"
+import { IconArrowUp, IconArrowUpRight } from "@tabler/icons-react"
 import Link from "next/link"
 import { useCallback, useEffect, useRef, useState } from "react"
 import { Logo } from "@/components/brand/logo"
 import { CORES, LOGOTIPO } from "@/components/brand/marca-dados"
+import { MARCA } from "@/lib/marca"
 import { cn } from "@/lib/utils"
 import { Adesivo, ROTULOS_ADESIVO, type TipoAdesivo } from "./adesivos"
 
@@ -300,6 +301,12 @@ export function RodapeOrbital() {
                   Marca e assets<span className="ro-ast">*</span>
                 </Link>
               </li>
+              <li className="ro-linha" style={{ "--i": 2 } as React.CSSProperties}>
+                <a href={MARCA.gatlas} target="_blank" rel="noopener noreferrer">
+                  Conhecer o Gatlas
+                  <IconArrowUpRight className="ml-[0.15em] inline size-[0.7em] align-[0.05em]" stroke={2.25} aria-hidden="true" />
+                </a>
+              </li>
             </ul>
             <Link href="/sobre" className="ro-fontes">
               Sobre as fontes dos dados
@@ -307,6 +314,21 @@ export function RodapeOrbital() {
                 <path d="M1 5C7 1 11 1 15 4S24 8 29 4S38 0 43 4S52 8 57 4S66 1 71 4S80 7 87 3" />
               </svg>
             </Link>
+            <p className="ro-nota ro-lab">
+              Parte do{" "}
+              <a href={MARCA.labUrl} target="_blank" rel="noopener noreferrer">
+                <strong>{MARCA.lab}</strong>
+              </a>
+              : Gatélite observa,{" "}
+              <a href={MARCA.gatlas} target="_blank" rel="noopener noreferrer">
+                Gatlas
+              </a>{" "}
+              descobre,{" "}
+              <a href={MARCA.gatoterra} target="_blank" rel="noopener noreferrer">
+                Gatoterra
+              </a>{" "}
+              preserva. Um universo de ciência aberta, criado para pessoas curiosas.
+            </p>
             <p className="ro-nota">
               *Projeto independente, feito com dados abertos. Sem ligação oficial com a NASA. Nada é rastreado, nada é
               vendido.
